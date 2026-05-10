@@ -10,7 +10,10 @@ class student {
     }
 
 
-    public String toString() // this is called method overriding, where you have a method in the parent class and you override it in the child class. In this case, we are overriding the toString() method of the Object class, which is the parent class of all classes in Java. The toString() method is used to return a string representation of the object. By default, it returns the class name followed by the hash code of the object, but we can override it to return a more meaningful string representation of the object.
+    public String toString() // this is called method overriding, where you have a method in the parent class and you override it in the child class.
+    //  In this case, we are overriding the toString() method of the Object class, which is the parent class of all classes in Java. 
+    // The toString() method is used to return a string representation of the object. 
+    // By default, it returns the class name followed by the hash code of the object, but we can override it to return a more meaningful string representation of the object.
     // explicitly we added public here since the toString() method in the Object class is public, so we need to maintain the same access modifier while overriding it.
     
     {
